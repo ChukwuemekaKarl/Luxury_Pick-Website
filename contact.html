@@ -1,0 +1,203 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Luxury Pick By Fina</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Cormorant+Garamond:wght@300;400;500&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+     <!-- Header/Navigation -->
+    <header class="header">
+        <div class="container nav-container">
+            <a href="./about.html" class="logo "><img src="./img&videos/Luxury-pick web-logo-01.png" width="170vw" alt=""></a>
+            
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <i class="fas fa-bars"></i>
+            </button>
+            
+            <ul class="nav-links" id="navLinks">
+                <li><a href="./index.html">Home</a></li>
+                <li><a href="./collections.html">Collections</a></li>
+                <li><a href="./about.html">About Us</a></li>
+                <li><a href="./blog.html">Blog</a></li>
+                <li><a href="./contact.html">Contact</a></li>
+            </ul>
+            
+            <div class="nav-icons">
+                <a href="#" id="searchBtn"><i class="fas fa-search"></i></a>
+                <a href="#"><i class="far fa-heart"></i></a>
+                <a href="#"><i class="fas fa-shopping-bag"></i></a>
+                <a href="#"><i class="far fa-user"></i></a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content (Will be replaced by each page's content) -->
+    <main id="main-content">
+        <!-- Home Page Content will be loaded here by JavaScript -->
+        <!-- Contact Page -->
+                <section class="contact-hero">
+                    <div class="container">
+                        <h1>Get in Touch</h1>
+                        <p class="serif" style="font-size: 1.2rem; max-width: 600px;">Experience personalized service from our luxury fashion consultants.</p>
+                    </div>
+                </section>
+                
+                <section class="contact section-padding">
+                    <div class="container">
+                        <div class="contact-container">
+                            <div class="contact-form">
+                                <h2>Book a Personal Consultation</h2>
+                                <p style="margin-bottom: 2rem;">Schedule a one-on-one appointment with our style experts, available in-store or virtually.</p>
+                                
+                                <form id="consultationForm">
+                                    <div class="form-group">
+                                        <label for="fullName">Full Name *</label>
+                                        <input type="text" id="fullName" required>
+                                    </div>
+                                    
+                                    <div class="form-group">
+                                        <label for="email">Email Address *</label>
+                                        <input type="email" id="email" required>
+                                    </div>
+                                    
+                                    <div class="form-group">
+                                        <label for="phone">Phone Number</label>
+                                        <input type="tel" id="phone">
+                                    </div>
+                                    
+                                    <div class="form-group">
+                                        <label for="service">Service Type *</label>
+                                        <select id="service" required>
+                                            <option value="">Select a service</option>
+                                            <option value="personal">Personal Styling Session</option>
+                                            <option value="virtual">Virtual Consultation</option>
+                                            <option value="special">Special Occasion Styling</option>
+                                            <option value="wardrobe">Wardrobe Audit</option>
+                                        </select>
+                                    </div>
+                                    
+                                    <div class="form-group">
+                                        <label for="date">Preferred Date *</label>
+                                        <input type="date" id="date" required>
+                                    </div>
+                                    
+                                    <div class="form-group">
+                                        <label for="message">Additional Information</label>
+                                        <textarea id="message" rows="4" placeholder="Tell us about your style preferences, upcoming events, or any specific needs..."></textarea>
+                                    </div>
+                                    
+                                    <button type="submit" class="btn" style="width: 100%;">Submit Request</button>
+                                </form>
+                            </div>
+                            
+                            <div class="contact-info">
+                                <h2>Contact Information</h2>
+                                <p style="margin-bottom: 2rem;">Our team is available to assist you with any inquiries or styling needs.</p>
+                                
+                                <div class="contact-card">
+                                    <div class="contact-icon">
+                                        <i class="fas fa-map-marker-alt"></i>
+                                    </div>
+                                    <div>
+                                        <h3>Luxury-<span class="gold-color">Pick</span></h3>
+                                        <p>Jedidah Estate<br>Enugu, Nigeria</p>
+                                        <p style="margin-top: 0.5rem;"><strong>Hours:</strong> Mon-Sat 10:00-19:00</p>
+                                    </div>
+                                </div>
+                                
+                                <div class="contact-card">
+                                    <div class="contact-icon">
+                                        <i class="fas fa-phone"></i>
+                                    </div>
+                                    <div>
+                                        <h3>Phone & Email</h3>
+                                        <p>+234 90 2633 2933<br>clientcare@luxurypick.com</p>
+                                        <p style="margin-top: 0.5rem;">For priority clients: +234 90 2633 2933</p>
+                                    </div>
+                                </div>
+                                
+                                <div class="contact-card">
+                                    <div class="contact-icon">
+                                        <i class="fas fa-concierge-bell"></i>
+                                    </div>
+                                    <div>
+                                        <h3>Services</h3>
+                                        <p>• Personal Shopping<br>• Frontals & Extentions<br>• Gift Wrapping<br>• Home Delivery</p>
+                                    </div>
+                                </div>
+                                
+                                <div class="stores-map">
+                                    <div style="text-align: center;">
+                                        <i class="fas fa-map-marked-alt" style="font-size: 3rem; color: var(--gold); margin-bottom: 1rem;"></i>
+                                        <h3>Store Locator</h3>
+                                        <p>Find our boutiques worldwide</p>
+                                        <a href="#" class="btn" style="margin-top: 1rem;">View All Locations</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>Luxury<span class="gold-color">Pick</span></h3>
+                    <p>Elevating everyday luxury through exquisite craftsmanship and timeless design for the discerning woman.</p>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-pinterest-p"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="collections.html">New Arrivals</a></li>
+                        <li><a href="collections.html">Wigs</a></li>
+                        <li><a href="collections.html">Accessories</a></li>
+                        <li><a href="blog.html">Style Guide</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Customer Service</h3>
+                    <ul class="footer-links">
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="#">Delivery Information</a></li>
+                        <li><a href="#">Returns & Exchanges</a></li>
+                        <li><a href="#">FAQs</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Newsletter</h3>
+                    <p>Subscribe to receive updates, access to exclusive sales, and more.</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Your email address" required>
+                        <button type="submit"><i class="fas fa-arrow-right"></i></button>
+                    </form>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2023 Luxury Pick. All rights reserved. | <a href="#" style="color: var(--dusty-rose);">Privacy Policy</a> | <a href="#" style="color: var(--dusty-rose);">Terms of Service</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="./script.js"></script>
+</body>
+</html>
