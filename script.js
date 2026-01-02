@@ -25,7 +25,7 @@
         });
         
         // Search functionality
-        const searchBtn = document.getElementById('searchBtn');
+       /* const searchBtn = document.getElementById('searchBtn');
         if (searchBtn) {
             searchBtn.addEventListener('click', (e) => {
                 e.preventDefault();
@@ -35,7 +35,7 @@
                     // In a real implementation, you would redirect to search results
                 }
             });
-        }
+        }*/
         
         // Wishlist functionality
         document.addEventListener('click', (e) => {
